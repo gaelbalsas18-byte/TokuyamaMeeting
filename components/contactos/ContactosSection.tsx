@@ -224,7 +224,6 @@ export default function ContactosSection() {
         ))}
       </div>
 
-
         {/* ===== DESCRIPCIÓN ===== */}
 
        <p
@@ -247,8 +246,6 @@ export default function ContactosSection() {
     </motion.div>
   </AnimatePresence>
 </div>
-
-
 
       {/* ===== INDICADORES ===== */}
 
